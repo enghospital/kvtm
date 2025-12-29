@@ -1,0 +1,44 @@
+/* ===== GROWING EFFECT ===== */
+.plot.growing {
+  animation: breathing 1.5s ease-in-out infinite;
+}
+
+@keyframes breathing {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+/* ===== READY SHINE ===== */
+.plot.ready {
+  animation: shine 1s infinite alternate;
+}
+
+@keyframes shine {
+  from {
+    box-shadow: 0 0 10px gold;
+  }
+  to {
+    box-shadow: 0 0 20px orange;
+  }
+}
+
+/* ===== GOLD POPUP (dùng sau) ===== */
+.gold-popup {
+  position: absolute;
+  color: gold;
+  font-weight: bold;
+  pointer-events: none;
+  animation: popup 1s ease-out forwards;
+}
+
+@keyframes popup {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+}

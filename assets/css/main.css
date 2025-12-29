@@ -1,0 +1,66 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: linear-gradient(#b3e5ff, #ffffff);
+  min-height: 100vh;
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+  background: #4fc3f7;
+  color: white;
+  padding: 12px 20px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===== APP ===== */
+#app {
+  padding: 20px;
+}
+
+/* ===== GARDEN ===== */
+.garden {
+  display: grid;
+  grid-template-columns: repeat(4, 110px);
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* ===== PLOT ===== */
+.plot {
+  width: 110px;
+  height: 110px;
+  background: #a1887f;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.plot:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+}
+
+/* ===== STATES ===== */
+.plot.growing {
+  background: #66bb6a;
+}
+
+.plot.ready {
+  background: #ffd54f;
+}
